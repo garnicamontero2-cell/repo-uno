@@ -12,3 +12,5 @@ def sumar_optimizada(numeros):
 
 print(sumar_optimizada([10, 20, 30, 40]))  # 100
 >>>>>>> optimizando-func.py
+
+a=="Hola maquina aver si hay cambios"
